@@ -473,6 +473,17 @@
           "ref_text": "Sufficient:30\u2013100 / Deficient:< 20"
         }
       ]
+    },
+    "CARDIAC MARKERS": {
+      "Troponin I": [
+        {
+          "name": "Troponin I",
+          "unit": "",
+          "ref_low": "",
+          "ref_high": "",
+          "ref_text": "Negative"
+        }
+      ]
     }
   }
 }
