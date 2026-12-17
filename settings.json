@@ -483,6 +483,15 @@
           "ref_high": "",
           "ref_text": "Negative"
         }
+      ],
+      "High-Sensitivity Troponin-I": [
+        {
+          "name": "High-Sensitivity Troponin-I",
+          "unit": "ng/L",
+          "ref_low": "",
+          "ref_high": "",
+          "ref_text": "<34"
+        }
       ]
     }
   }
