@@ -201,8 +201,8 @@
       ],
       "Anti-tTG IgA (Anti-Tissue Transglutaminase IgA)": [
         {
-          "name": "Anti-tTG IgA (Anti-Tissue Transglutaminase IgA)",
-          "unit": "AU/Ml",
+          "name": "Anti-tTG IgA ",
+          "unit": "AU/mL",
           "ref_low": "",
           "ref_high": "",
           "ref_text": "Negative: <20.   Positive: >20"
