@@ -207,6 +207,15 @@
           "ref_high": "",
           "ref_text": "Negative: <20.   Positive: >20"
         }
+      ],
+      "Anti-tTG IgA (Anti-Tissue Transglutaminase IgG)": [
+        {
+          "name": "Anti-tTG IgA (Anti-Tissue Transglutaminase IgG)",
+          "unit": "AU/Ml",
+          "ref_low": "",
+          "ref_high": "",
+          "ref_text": "Negative: <20.   Positive: >20"
+        }
       ]
     },
     "HORMONES": {
